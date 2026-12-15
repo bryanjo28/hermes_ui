@@ -5,6 +5,18 @@
 
 const LOCALES = {
   en: {
+    tab_alerts: 'Alert',
+    alerts_subtitle: 'Monitoring results',
+    alerts_filters: 'Filter monitoring alerts',
+    alerts_all: 'All',
+    alerts_unread: 'Unread',
+    alerts_empty_title: 'No monitoring data yet',
+    alerts_empty_unread: 'No unread monitoring alerts',
+    alerts_empty_detail: 'Monitoring is not connected yet. Results will appear here once the service is connected.',
+    alerts_severity_info: 'Info',
+    alerts_severity_warning: 'Warning',
+    alerts_severity_critical: 'Critical',
+    alerts_severity_label: 'Severity',
     composer_placeholder_read_only: 'Read-only in WebUI',
     composer_read_only_connection: 'How to connect',
     offline_title: 'Connection lost',

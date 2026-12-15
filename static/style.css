@@ -5366,8 +5366,9 @@ main.main > #mainKanban,
 main.main > #mainWorkspaces,
 main.main > #mainProfiles,
 main.main > #mainInsights,
+main.main > #mainAlerts,
 main.main > #mainLogs{display:none;}
-main.main:not(.showing-settings):not(.showing-skills):not(.showing-memory):not(.showing-tasks):not(.showing-kanban):not(.showing-workspaces):not(.showing-profiles):not(.showing-insights):not(.showing-logs):not(.showing-plugin) > #mainChat{display:flex;}
+main.main:not(.showing-settings):not(.showing-skills):not(.showing-memory):not(.showing-tasks):not(.showing-kanban):not(.showing-workspaces):not(.showing-profiles):not(.showing-insights):not(.showing-logs):not(.showing-alerts):not(.showing-plugin) > #mainChat{display:flex;}
 main.main.showing-settings > #mainSettings{display:flex;overflow-y:auto;}
 main.main.showing-skills > #mainSkills{display:flex;}
 main.main.showing-memory > #mainMemory{display:flex;}
@@ -5376,6 +5377,19 @@ main.main.showing-kanban > #mainKanban{display:flex;overflow-y:auto;}
 main.main.showing-workspaces > #mainWorkspaces{display:flex;}
 main.main.showing-profiles > #mainProfiles{display:flex;}
 main.main.showing-logs > #mainLogs{display:flex;}
+main.main.showing-alerts > #mainAlerts{display:flex;}
+.alerts-subtitle{color:var(--muted);font-size:13px;margin:4px 0 0;}
+.alerts-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:16px 32px;border-bottom:1px solid var(--border);}
+.alerts-filters{display:flex;flex-wrap:wrap;gap:6px;}
+.alerts-filter{font:inherit;font-size:13px;min-height:36px;padding:6px 14px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--muted);cursor:pointer;}
+.alerts-filter[aria-pressed="true"]{background:var(--surface-2);color:var(--text);border-color:var(--muted);}
+.alerts-filter:focus-visible{outline:2px solid var(--text);outline-offset:3px;}
+.alerts-severity{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--muted);font-size:12px;}
+.alerts-sidebar-note{padding:12px;color:var(--muted);font-size:13px;line-height:1.55;}
+#mainAlerts .main-view-title{margin:0;}
+#mainAlerts .main-view-empty-title{margin:4px 0 0;}
+#mainAlerts .main-view-empty-sub{margin:0;}
+@media(max-width:700px){.alerts-toolbar{padding:12px 16px;}.alerts-filter{min-height:44px;}}
 main.main.showing-plugin > #mainPlugin{display:flex;}
 main.main > #mainPlugin{display:none;}
 #mainPlugin .main-view-body{flex:1;display:flex;flex-direction:column;overflow:hidden;}

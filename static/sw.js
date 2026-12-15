@@ -7,7 +7,7 @@
 
 // Cache version is injected by the server at request time (routes.py /sw.js handler).
 // Bumps automatically whenever the git commit changes — no manual edits needed.
-const CACHE_NAME = 'hermes-shell-__WEBUI_VERSION__';
+const CACHE_NAME = 'hermes-shell-__WEBUI_VERSION__-monitoring-alerts-1';
 
 // Static assets that form the app shell.
 //
@@ -21,8 +21,11 @@ const CACHE_NAME = 'hermes-shell-__WEBUI_VERSION__';
 // can make valid password submits fail until the user clears browser cache.
 // Navigations populate './' only after a successful non-redirect network load.
 const VQ = '?v=__WEBUI_VERSION__';
+// These files gained Alert together. Keep their URLs in sync with index.html
+// even when a local Git dirty probe times out and the base version stays fixed.
+const ALERT_ASSET_REV = '-monitoring-alerts-1';
 const SHELL_ASSETS = [
-  './static/style.css' + VQ,
+  './static/style.css' + VQ + ALERT_ASSET_REV,
   './static/pwa-startup.js' + VQ,
   './static/boot.js' + VQ,
   './static/assistant_turn_anchors.js' + VQ,
@@ -30,10 +33,11 @@ const SHELL_ASSETS = [
   './static/ui.js' + VQ,
   './static/messages.js' + VQ,
   './static/sessions.js' + VQ,
-  './static/panels.js' + VQ,
+  './static/panels.js' + VQ + ALERT_ASSET_REV,
+  './static/alerts.js' + VQ,
   './static/commands.js' + VQ,
   './static/icons.js' + VQ,
-  './static/i18n.js' + VQ,
+  './static/i18n.js' + VQ + ALERT_ASSET_REV,
   './static/workspace.js' + VQ,
   './static/terminal.js' + VQ,
   './static/onboarding.js' + VQ,
